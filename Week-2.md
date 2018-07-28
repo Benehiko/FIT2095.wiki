@@ -2,12 +2,12 @@
 
 Covered in this week:
 
-- Introducing MEAN
-- Node.js Fundamentals
-- Node.js Server
-- Hosting html pages
-- Parsing parameters from url
-- Url routing
+* Introducing MEAN
+* Node.js Fundamentals
+* Node.js Server
+* Hosting html pages
+* Parsing parameters from url
+* Url routing
 
 - [ ] Code Examples covered
 
