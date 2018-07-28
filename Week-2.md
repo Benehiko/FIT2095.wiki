@@ -37,3 +37,19 @@ To run your application
 `node <application-name>.js`
 
 **Please look at code examples folder for examples of running code**
+
+## Lab 1
+
+### Tasks
+* add a new function that removes all the elements in the queue
+* add a new function that adds set of items into the queue
+  * E.g: queue.addAll([3,7,1,9])
+* add a function that pops (dequeues) N elements from the queue. The function should reject the input if there is no enough element to be removed.
+  * E.g: queue.dequeueN(2); // pop 2 elements
+* add a new function that prints the content of the queue with their indexes. The output can be something like:
+  * 1–>34
+  * 2–>30
+  * 3–>11
+  * 4–>-3
+
+[Code to build from](https://gist.github.com/Benehiko/3c97fb6c4a011064b034bf3cfbe21f77)
