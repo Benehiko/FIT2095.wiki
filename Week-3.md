@@ -1,13 +1,16 @@
 ## Week 3
 
 Covered this week:
-
-
+Learning Objectives:
+- Express.js
+- Routing
+- Route parameters
+- Router-level middleware
 - [ ] Code examples covered
 
 ## Resources
 
-[Alexandria Repository](https://www.alexandriarepository.org/module/week-2-node-js-fundamentals-background-and-first-server-app/)
+[Alexandria Repository](https://www.alexandriarepository.org/module/week-3-developing-a-basic-site-with-node-js-and-express/)
 
 ## Lab 2
 You are required to build a web application that consists of three pages and a server:
