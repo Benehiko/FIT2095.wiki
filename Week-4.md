@@ -7,6 +7,9 @@ Learning Objectives:
 - Start Web Application Development
 - [ ] Code examples covered
 
+## Pre-reading Quiz
+[Week 4 Pre-reading Quiz](https://drive.google.com/a/monash.edu/file/d/1cPc1FYKTkhLwkcXdD3PIgw9NWiEafyym/view?usp=sharing)
+
 ## Resources
 [Alexandria Repository]()
 
