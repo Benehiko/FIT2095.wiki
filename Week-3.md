@@ -8,8 +8,10 @@ Learning Objectives:
 - Router-level middleware
 - [ ] Code examples covered
 
-## Resources
+## Pre-reading Quiz
+[Week 3 Pre-reading Quiz](https://drive.google.com/a/monash.edu/file/d/1al8OY_atfzQRnepuhOoBT1S2js_t8wC3/view?usp=sharing)
 
+## Resources
 [Alexandria Repository](https://www.alexandriarepository.org/module/week-3-developing-a-basic-site-with-node-js-and-express/)
 
 ## Lab 2
