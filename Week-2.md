@@ -11,6 +11,9 @@ Covered in this week:
 
 - [ ] Code Examples covered
 
+## Pre-reading Quiz
+[Week 2 Pre-reading Quiz](https://drive.google.com/a/monash.edu/file/d/1yQG54O0CFANWEEumWXIIg1kvLTofbPB3/view?usp=sharing)
+
 ## Resources
 [Alexandria Repository](https://www.alexandriarepository.org/module/week-2-node-js-fundamentals-background-and-first-server-app/)
 
