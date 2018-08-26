@@ -17,4 +17,4 @@ Learning Objectives:
 [Alexandria Repository](https://www.alexandriarepository.org/module/week-6-advanced-mongodb/)
 
 ## Lab 5
-[Alexandria Lab 5 for Week 6](https://www.alexandriarepository.org/module/week-4-advanced-express-js/#labweek5)
+[Alexandria Lab 5 for Week 6](https://www.alexandriarepository.org/module/week-5-mongodb/#labweek6)
