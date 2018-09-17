@@ -1,7 +1,11 @@
 ## Week 9
 
 Covered this week:
-
+- Angular Services
+- Dependency Injection
+- Create a component
+- HTTP CRUD operation through Angular
+- Serving Angular UI using Express
 
 ## Pre-reading Quiz
 [Week 9 Pre-reading Quiz](https://drive.google.com/a/monash.edu/file/d/1I6dEf_Hvvqf_ecYTRW_TofLvQHSzqObA/view?usp=sharing)
