@@ -7,7 +7,7 @@ Covered this week:
 - Client Routing and Navigation in Angular
 
 ## Pre-reading Quiz
-[Week 10 Pre-reading Quiz]()
+[Week 10 Pre-reading Quiz](https://drive.google.com/a/monash.edu/file/d/11myk1IvhQvvK7U7Q5JFfoByNsb23ge0I/view?usp=sharing)
 
 ## Resources
 [Alexandria Repository Part 1](https://www.alexandriarepository.org/module/week-10-single-page-application-using-mean-stack/)
