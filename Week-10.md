@@ -11,6 +11,7 @@ Covered this week:
 
 ## Resources
 [Alexandria Repository Part 1](https://www.alexandriarepository.org/module/week-10-single-page-application-using-mean-stack/)
+
 [Alexandria Repository Part 2](https://www.alexandriarepository.org/module/deploy-mean-application-on-google-cloud/)
 
 ## Lab 9
