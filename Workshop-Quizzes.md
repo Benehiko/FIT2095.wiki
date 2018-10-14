@@ -2,13 +2,13 @@
 
 ### Weeks in order:
 
-- [Week 2](https://drive.google.com/open?id=1LBGbgjWKSFfbzPNjWXLkB18AA8JcwJn35srSO_GHr_E)
-- [Week 3](https://drive.google.com/a/monash.edu/file/d/1wDeJeBqKqUEAUwCyUj8HAD8rVpOD7H8Q/view?usp=sharing)
-- [Week 4](https://drive.google.com/a/monash.edu/file/d/1cjESsf3Og0o7pmtOwOozOfeOPg6rvXAb/view?usp=sharing)
-- [Week 5](https://docs.google.com/document/d/1Mi-b9ZvsvyKTsV4KYDhZAtOHC5U4jKfbnXZawD4qZiE/edit?usp=sharing)
-- [Week 6](https://docs.google.com/document/d/1OnCYNPUzpx6ZnaWIo8ot6n-t5OLhpv5L5tYc-3t06SQ/edit?usp=sharing)
+- [Week 2](https://drive.google.com/a/monash.edu/file/d/132ulEQRVKqF1QJigvBh8eIDZaG4Be5Os/view?usp=sharing)
+- [Week 3](https://drive.google.com/a/monash.edu/file/d/1OJ2kP1-0yvJzeWZyWakIcCIXYOh9SJpu/view?usp=sharing)
+- [Week 4](https://drive.google.com/a/monash.edu/file/d/1hYjW1G9-4NwsfSzbfARNNnk86LBq9Lik/view?usp=sharing)
+- [Week 5](https://drive.google.com/a/monash.edu/file/d/1nBvzQeKL1HeuWWg1xJnP1xDV9I6sdXsK/view?usp=sharing)
+- [Week 6](https://drive.google.com/a/monash.edu/file/d/1xR_NWBF5hsCSxxGbGeLAAWZNECz7VRBW/view?usp=sharing)
 - [Week 7 Coming]()
 - [Week 8 Coming]()
-- [Week 9](https://docs.google.com/document/d/1go4vA7R-SwxofciYlAlcOENWApM6ManiDIBpdQRz6eg/edit?usp=sharing)
+- [Week 9](https://drive.google.com/a/monash.edu/file/d/1y0-3VCST4ti_V3-R3OnYoZ9uoZjxnQUg/view?usp=sharing)
 - [Week 10 Coming]()
 - [Week 11 Coming]()
