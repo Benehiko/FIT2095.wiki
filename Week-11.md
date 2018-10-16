@@ -14,4 +14,4 @@ Covered this week:
 [Alexandria Repository](https://www.alexandriarepository.org/module/week-11-real-time-bidirectional-event-based-communication/)
 
 ## Lab 10
-[Alexandria Lab 10 for Week 11]()
+[Alexandria Lab 10 for Week 11](https://www.alexandriarepository.org/module/week-11-real-time-bidirectional-event-based-communication/#labweek12)
