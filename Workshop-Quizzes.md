@@ -8,7 +8,7 @@
 - [Week 4](https://drive.google.com/a/monash.edu/file/d/1nBvzQeKL1HeuWWg1xJnP1xDV9I6sdXsK/view?usp=sharing)
 - [Week 5](https://drive.google.com/a/monash.edu/file/d/1OJ2kP1-0yvJzeWZyWakIcCIXYOh9SJpu/view?usp=sharing)
 - [Week 6](https://drive.google.com/a/monash.edu/file/d/132ulEQRVKqF1QJigvBh8eIDZaG4Be5Os/view?usp=sharing)
-- [Week 7 Coming]()
+- [Week 7](https://drive.google.com/a/monash.edu/file/d/1_b7whn0yMfvESmoC_iE5FdaZpYU1nfNk/view?usp=sharing)
 - [Week 8 Coming]()
 - [Week 9](https://drive.google.com/a/monash.edu/file/d/1hYjW1G9-4NwsfSzbfARNNnk86LBq9Lik/view?usp=sharing)
 - [Week 10 Coming]()
