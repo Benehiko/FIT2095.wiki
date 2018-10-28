@@ -11,7 +11,7 @@ Learning Objectives:
 [Week 4 Pre-reading Quiz](https://drive.google.com/a/monash.edu/file/d/1cPc1FYKTkhLwkcXdD3PIgw9NWiEafyym/view?usp=sharing)
 
 ## Resources
-[Alexandria Repository]()
+[Alexandria Repository](https://www.alexandriarepository.org/module/week-4-advanced-express-js/)
 
 ## Lab 3
 You are required to build a web application that represents a warehouse management system.
